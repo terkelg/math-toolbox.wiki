@@ -1,6 +1,6 @@
 # Plans
-- [ ] deg2Rad
-- [ ] rad2Deg
+- [ ] degToRad
+- [ ] radToDeg
 - [ ] ClosestPowerOfTwo
 - [ ] fuzzyFloor
 - [ ] average
