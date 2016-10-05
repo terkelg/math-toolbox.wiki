@@ -1,0 +1,17 @@
+# Plans
+- [ ] deg2Rad
+- [ ] rad2Deg
+- [ ] ClosestPowerOfTwo
+- [ ] fuzzyFloor
+- [ ] average
+- [ ] fuzzyCeil
+- [ ] fuzzyGreaterThan
+- [ ] fuzzyLessThan
+- [ ] fuzzyEqual
+- [ ] maxAdd
+- [ ] minSub
+- [ ] wrap (loop-index)
+- [ ] isOdd
+- [ ] isEven
+- [ ] clampBottom
+- [ ] percent
