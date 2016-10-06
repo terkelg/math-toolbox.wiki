@@ -15,3 +15,7 @@
 - [ ] isEven
 - [ ] clampBottom
 - [ ] percent
+- [ ] sign
+- [ ] perlinNoise
+- [ ] nextPowerOfTwo
+- [ ] lerpUnclamped
