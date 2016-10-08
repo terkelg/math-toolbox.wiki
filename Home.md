@@ -3,8 +3,8 @@
 - [ ] Add more math functions to the toolbox
 
 # Functions to add
-- [ ] degToRad
-- [ ] radToDeg
+- [x] degToRad
+- [x] radToDeg
 - [ ] ClosestPowerOfTwo
 - [ ] fuzzyFloor
 - [ ] average
