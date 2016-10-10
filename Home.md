@@ -5,16 +5,16 @@
 # Functions to add
 - [x] degToRad
 - [x] radToDeg
-- [ ] ClosestPowerOfTwo
-- [ ] fuzzyFloor
+- [x] ClosestPowerOfTwo
+- [x] fuzzyFloor
 - [ ] average
-- [ ] fuzzyCeil
-- [ ] fuzzyGreaterThan
-- [ ] fuzzyLessThan
-- [ ] fuzzyEqual
+- [x] fuzzyCeil
+- [x] fuzzyGreaterThan
+- [x] fuzzyLessThan
+- [x] fuzzyEqual
 - [ ] maxAdd
 - [ ] minSub
-- [ ] wrap (loop-index)
+- [ ] between
 - [ ] isOdd
 - [ ] isEven
 - [ ] clampBottom
