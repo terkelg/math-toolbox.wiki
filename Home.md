@@ -23,3 +23,4 @@
 - [ ] perlinNoise
 - [ ] nextPowerOfTwo
 - [ ] lerpUnclamped
+- [ ] inverseLerp
