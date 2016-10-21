@@ -12,8 +12,8 @@
 - [x] fuzzyGreaterThan
 - [x] fuzzyLessThan
 - [x] fuzzyEqual
-- [ ] maxAdd
-- [ ] minSub
+- [x] maxAdd
+- [x] minSub
 - [ ] between
 - [ ] isOdd
 - [ ] isEven
