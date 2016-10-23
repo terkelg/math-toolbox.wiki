@@ -15,12 +15,13 @@
 - [x] maxAdd
 - [x] minSub
 - [ ] between
-- [ ] isOdd
-- [ ] isEven
+- [ ] within
+- [x] isOdd
+- [x] isEven
 - [ ] clampBottom
-- [ ] percent
-- [ ] sign
+- [x] percent
 - [ ] perlinNoise
+- [ ] deltaTime
 - [ ] nextPowerOfTwo
 - [ ] lerpUnclamped
 - [ ] inverseLerp
