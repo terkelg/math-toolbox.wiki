@@ -7,7 +7,7 @@
 - [x] radToDeg
 - [x] ClosestPowerOfTwo
 - [x] fuzzyFloor
-- [ ] average
+- [x] average
 - [x] fuzzyCeil
 - [x] fuzzyGreaterThan
 - [x] fuzzyLessThan
