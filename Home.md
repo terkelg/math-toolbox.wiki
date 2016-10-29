@@ -25,4 +25,4 @@
 - [ ] nextPowerOfTwo
 - [ ] lerpUnclamped
 - [ ] inverseLerp
-- [ ] difference
+- [x] difference
