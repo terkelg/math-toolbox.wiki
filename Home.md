@@ -15,7 +15,7 @@
 - [x] maxAdd
 - [x] minSub
 - [ ] between
-- [ ] within
+- [x] within
 - [x] isOdd
 - [x] isEven
 - [ ] clampBottom
