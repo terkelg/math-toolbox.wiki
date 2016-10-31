@@ -14,7 +14,9 @@
 - [x] fuzzyEqual
 - [x] maxAdd
 - [x] minSub
-- [ ] between
+- [x] randomSign
+- [ ] clamp01
+- [ ] pingPong
 - [x] within
 - [x] isOdd
 - [x] isEven
