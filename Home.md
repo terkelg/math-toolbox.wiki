@@ -15,7 +15,7 @@
 - [x] maxAdd
 - [x] minSub
 - [x] randomSign
-- [ ] clamp01
+- [x] clamp01
 - [ ] pingPong
 - [x] within
 - [x] isOdd
@@ -23,8 +23,10 @@
 - [ ] clampBottom
 - [x] percent
 - [ ] perlinNoise
-- [ ] deltaTime
+- [x] deltaTime
 - [ ] nextPowerOfTwo
 - [ ] lerpUnclamped
 - [ ] inverseLerp
 - [x] difference
+
+Maybe more trig functions?
