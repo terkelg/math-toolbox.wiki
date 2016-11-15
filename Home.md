@@ -28,5 +28,7 @@
 - [ ] lerpUnclamped
 - [ ] inverseLerp
 - [x] difference
+- [ ] signedDistance()
 
+Inspiration: GLSL
 Maybe more trig functions?
